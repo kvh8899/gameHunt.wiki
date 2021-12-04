@@ -27,3 +27,9 @@ log the user in
 features in the app.
 
 - demo login feature is available on the login page
+
+# Discussion
+- Any user will be able to view the discussion
+- logged in users can post comments
+- logged in users can delete their comments
+- logged in users can edit their comments
