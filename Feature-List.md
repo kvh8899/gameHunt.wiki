@@ -30,6 +30,9 @@ features in the app.
 
 # Discussion
 - Any user will be able to view the discussion
+
 - logged in users can post comments
+
 - logged in users can delete their comments
+
 - logged in users can edit their comments
