@@ -29,7 +29,10 @@ features in the app.
 - demo login feature is available on the login page
 
 # Discussion
-- Any user will be able to view the discussion
+- each post profile page will have a discussion section
+containing comments
+
+- any user will be able to read the discussion
 
 - logged in users can post comments
 
